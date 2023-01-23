@@ -1,4 +1,5 @@
 # Business Requirements Specification (BRS)
+This is a document that consists of the fully completed scope of a project, purpose, function, performance requirements, and human requirements.
 
 # Reading Notes
 ## SWEBOKwiki
@@ -67,12 +68,10 @@ https://sites.google.com/site/profvanselow/success/research
 * identify: know where to find different kinds of info, use the internet for info, evaluate credibility, library research
 
 ## Ch. 4 The Business Analyst
-
-
-
-## Ch. 5 Establishing The Business
-
-
+* Enables change in an organizational context by defining needs and recommending solutions that deliver value to stakeholders
+* an individual who analyze, documents, and validates the needs of stakeholders
+* principle interpreter
 
 
 # My Business Analysis
+I prepared my BRS by deciding what idea I am going to present to the club.
