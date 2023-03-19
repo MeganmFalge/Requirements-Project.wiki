@@ -33,3 +33,5 @@
 **User Stories**
 > * I plan on asking students that are involved in the food forest, club members, officers, and community members that want to get involved. 
 
+[Elicitation Notes](https://github.com/MeganmFalge/Requirements-Project/wiki/Elicitation-Notes)
+
