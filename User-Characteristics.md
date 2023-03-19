@@ -13,7 +13,7 @@
 * Any education level
 
 ## Elicitation Plan
-*** Interview**
+**Interview**
 > * What would a highly successful solution do for you?
 > * What goals could this product help you accomplish?
 > * What qualities are critical for the specific parts of the product?
@@ -21,7 +21,7 @@
 > * What events must the product respond to? 
 > * What is the most important to you about the product?
 
-*** Prototypes**
+**Prototypes**
 > * Interactive map connected to the actual food forest with sign or QR codes that actually work
 > * Within each plant mentioned in the interactive map there will be a plant database 
 > * The plant database will include name, origin, what it's used for, edible, medicinal
@@ -30,6 +30,6 @@
 > * Upcoming Events
 > * Calender with plants in season, events, club meetings, service learning 
 
-*** User Stories**
+**User Stories**
 > * I plan on asking students that are involved in the food forest, club members, officers, and community members that want to get involved. 
 
